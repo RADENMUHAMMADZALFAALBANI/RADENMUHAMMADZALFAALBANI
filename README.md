@@ -54,7 +54,6 @@ currently : Learning offensive security fundamentals
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=2ECC71&text_color=C9D1D9" width="48%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71" width="48%" />
 
 </div>
