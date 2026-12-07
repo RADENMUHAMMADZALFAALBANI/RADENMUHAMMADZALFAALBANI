@@ -1,77 +1,89 @@
-<div align="center">
-
 # Raden Muhammad Zalfa Albani
 
-Informatics Student · Cybersecurity Enthusiast
+### Aspiring Cybersecurity Engineer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2ECC71&center=true&vCenter=true&width=460&lines=Learning+Web+Security+%26+Reverse+Engineering;Kali+Linux+%7C+CTF+Player;Building+small+tools+while+I+learn)](https://git.io/typing-svg)
+`Informatics Student` · `Cybersecurity Enthusiast` · `Lifelong Learner`
 
-</div>
+I am an Informatics student passionate about cybersecurity, computer networks, and information security.
 
-<br>
+Currently developing my technical skills through hands-on labs, practical exercises, and continuous learning.
 
-## About
+My goal is to grow in both Offensive Security and Defensive Security, developing the knowledge and practical experience needed to become a professional Cybersecurity Engineer.
 
-I'm an informatics student currently focused on cybersecurity — mainly web security, reverse engineering, and CTF challenges. I use Kali Linux as my daily driver and spend most of my time reading write-ups, breaking small things (ethically), and building simple tools to understand how systems work under the hood.
+---
 
-```
-role      : Informatics Student
-focus     : Cybersecurity (Web Security, Reverse Engineering, CTF)
-os        : Kali Linux
-currently : Learning offensive security fundamentals
-```
+## About Me
 
-<br>
+- 🎓 Informatics Student
+- 🔐 Exploring Red Team & Blue Team
+- 🐧 Using Kali Linux in a VirtualBox lab environment
+- 🌐 Learning Computer Networking
+- 💻 Practicing Python and C++
+- 🎯 Building practical cybersecurity projects
 
-## Tech & Tools
+## Current Learning Path
 
-<div align="center">
+| Domain | Focus |
+|---|---|
+| Linux | Commands, permissions, users and groups |
+| Networking | TCP/IP, ports, protocols |
+| Programming | Python and C++ |
+| Red Team | Reconnaissance, Nmap, security testing |
+| Blue Team | Log analysis, monitoring, threat detection |
 
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+## Tools & Technologies
 
-</div>
+**Operating Systems**
 
-<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-## Currently Learning
+**Security & Networking**
 
-- Web application security (OWASP Top 10)
-- Reverse engineering fundamentals
-- Network protocols & packet analysis
-- Solving CTF challenges (web, forensics, reversing)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
 
-<br>
+**Programming & Development**
 
-## GitHub Stats
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-<div align="center">
+## Featured Projects
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71" width="48%" />
+| Repository | Description |
+|---|---|
+| [Cybersecurity Journey](https://github.com/RADENMUHAMMADZALFAALBANI/cybersecurity-journey) | My ongoing cybersecurity learning documentation |
+| Linux Fundamentals | Linux command-line practice and system administration |
+| Network Security Lab | Network discovery and scanning in a controlled lab |
+| Python Security Projects | Beginner Python projects for security learning |
 
-</div>
+## Learning Progress
 
-<br>
+- [x] Linux basic commands
+- [x] File and directory management
+- [x] Linux permissions
+- [x] User and group exploration
+- [ ] Networking fundamentals
+- [ ] Python for cybersecurity
+- [ ] Offensive security fundamentals
+- [ ] Defensive security fundamentals
+- [ ] Build practical security projects
 
-## Connect
+## GitHub Statistics
 
-<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RADENMUHAMMADZALFAALBANI&show_icons=true&hide_border=true&theme=transparent)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](#)
-[![Twitter](https://img.shields.io/badge/-Twitter-000000?style=flat-square&logo=x&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](#)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RADENMUHAMMADZALFAALBANI&layout=compact&hide_border=true&theme=transparent)
 
-</div>
+---
 
-<br>
+## Philosophy
 
-<div align="center">
-<sub>Thanks for stopping by.</sub>
-</div>
+> Consistency beats intensity. Every small step builds stronger foundations.
+
+**Learn. Practice. Document. Improve.**
+
